@@ -1,4 +1,4 @@
-# Calsy - Calculator Web Application
+# Calsy - Web calculator
 
 Calsy is a simple and responsive calculator web application built using **HTML, CSS, and JavaScript**. It allows users to perform basic arithmetic calculations through a clean and modern interface inspired by the **glassmorphism** design style.
 
